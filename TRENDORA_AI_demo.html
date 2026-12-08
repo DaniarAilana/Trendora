@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRENDORA AI — твой стиль начинается здесь</title>
+<style>
+:root{--ink:#211d20;--muted:#777078;--paper:#faf8f6;--cream:#f0e9e3;--rose:#b87983;--line:#e9e2df;--white:#fff;--dark:#30262b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}.top{padding:13px 6vw;background:#2e252a;color:#fff;text-align:center;font-size:11px;letter-spacing:2px}.nav{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.logo{font-family:Georgia,serif;font-size:27px;letter-spacing:3px}.logo span{color:var(--rose)}.navlinks{display:flex;gap:26px}.navlinks a{font-size:12px;color:#514950;text-decoration:none}.navbtn,.primary{border:0;background:var(--dark);color:#fff;padding:13px 20px;border-radius:3px;font-size:12px;letter-spacing:.5px}.hero{display:grid;grid-template-columns:1fr 1fr;min-height:540px;background:#eee7e2}.hero-copy{padding:90px 8vw 70px 12vw;display:flex;flex-direction:column;justify-content:center}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--rose);font-weight:bold}.hero h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(43px,5.5vw,75px);line-height:1.04;margin:20px 0}.hero p{color:#655d62;line-height:1.8;max-width:440px;font-size:14px}.hero-art{min-height:540px;background:linear-gradient(140deg,#d4c1ba,#9c7c7d);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}.hero-art:before{content:"";position:absolute;width:64%;height:83%;background:linear-gradient(145deg,#f5e9df,#b58c8a);border-radius:48% 48% 8% 8%;transform:rotate(-7deg);box-shadow:30px 30px 80px #4b343433}.hero-art:after{content:"T";font-family:Georgia,serif;font-size:230px;color:#ffffff55;position:absolute;right:12%;bottom:0}.art-note{position:absolute;bottom:35px;left:35px;color:white;letter-spacing:3px;font-size:10px;z-index:1}.section{padding:75px 8vw}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font:400 39px Georgia,serif;margin:10px}.section-head p{font-size:13px;color:var(--muted)}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:white;padding:28px;border:1px solid var(--line);min-height:180px}.feature .num{font:italic 25px Georgia;color:var(--rose)}.feature h3{font:400 22px Georgia;margin:18px 0 8px}.feature p{font-size:12px;line-height:1.7;color:var(--muted)}.wardrobe{background:#f0e9e5}.wardrobe-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.uploadbox{background:#fff;border:1px dashed #c7a7a8;padding:35px;text-align:center;min-height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center}.upload-icon{font-size:38px;color:var(--rose)}.uploadbox p{font-size:12px;color:var(--muted);line-height:1.7}.uploadbox input{max-width:100%;margin:15px}.preview{max-width:100%;max-height:260px;display:none;margin:10px auto;object-fit:contain}.analysis{margin-top:18px;background:#fff;padding:22px;display:none;border:1px solid var(--line)}.analysis h3{font:22px Georgia;margin-top:0}.analysis p,.analysis li{font-size:13px;line-height:1.7;color:#625a60}.palette{display:flex;gap:10px;margin:20px 0}.swatch{width:54px;height:54px;border-radius:50%;border:3px solid white;box-shadow:0 0 0 1px #ddd}.trend-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.trend{background:white;padding:13px;border:1px solid var(--line)}.trend-color{height:120px;margin-bottom:15px}.trend h3{font:20px Georgia;margin:5px 0}.trend p{font-size:11px;color:var(--muted);line-height:1.6}.experts{background:#30262b;color:white}.experts .section-head p{color:#c7b9bf}.expert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.expert{background:#41353c;padding:24px}.avatar{width:55px;height:55px;border-radius:50%;background:#b87983;display:grid;place-items:center;font:23px Georgia;color:#fff}.expert h3{font:21px Georgia;margin-bottom:5px}.expert small{color:#d6aeb4;letter-spacing:1px;font-size:9px}.expert p{font-size:12px;line-height:1.7;color:#d9cfd3}.community{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.community-card{background:#eee5e0;padding:35px}.community-card h3{font:30px Georgia;margin:0 0 12px}.community-card p{font-size:13px;line-height:1.7;color:#655d62}.footer{background:#211b1f;color:#eee;padding:35px 8vw;display:flex;justify-content:space-between;gap:20px;font-size:11px;letter-spacing:1px}.toast{position:fixed;bottom:20px;right:20px;background:#30262b;color:#fff;padding:14px 18px;font-size:12px;display:none;z-index:9;max-width:300px}
+@media(max-width:750px){.nav{padding:0 5vw}.navlinks{display:none}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 8vw}.hero-art{min-height:300px}.features,.expert-grid,.trend-grid{grid-template-columns:1fr 1fr}.wardrobe-grid,.community{grid-template-columns:1fr}.section{padding:55px 6vw}.footer{flex-direction:column}.section-head h2{font-size:32px}}
+@media(max-width:460px){.features,.expert-grid,.trend-grid{grid-template-columns:1fr}.trend-color{height:90px}.logo{font-size:22px}.navbtn{padding:10px}}
+</style>
+</head>
+<body>
+<div class="top">FASHION INTELLIGENCE · PERSONAL STYLE · COMMUNITY</div>
+<nav class="nav">
+  <div class="logo">TRENDO<span>RA</span></div>
+  <div class="navlinks"><a href="#wardrobe">МОЙ ГАРДЕРОБ</a><a href="#trends">ТРЕНДЫ</a><a href="#experts">ЭКСПЕРТЫ</a><a href="#community">СООБЩЕСТВО</a></div>
+  <button class="navbtn" onclick="document.getElementById('wardrobe').scrollIntoView({behavior:'smooth'})">МОЙ СТИЛЬ ↗</button>
+</nav>
+<header class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">ТВОЯ МОДА. ТВОИ ПРАВИЛА.</div>
+    <h1>Открой свой<br><i>стиль</i> заново.</h1>
+    <p>TRENDORA AI объединяет персонального AI-стилиста, анализ модных тенденций и советы fashion-экспертов. Начни с собственного гардероба.</p>
+    <div style="margin-top:25px"><button class="primary" onclick="document.getElementById('wardrobe').scrollIntoView({behavior:'smooth'})">ПРОАНАЛИЗИРОВАТЬ ГАРДЕРОБ ↗</button></div>
+  </div>
+  <div class="hero-art"><div class="art-note">STYLE IS PERSONAL — SS / 2027</div></div>
+</header>
+<section class="section">
+  <div class="section-head"><div class="eyebrow">DISCOVER YOURSELF</div><h2>Мода, которая понимает тебя</h2><p>От вещей в твоём шкафу — к образам, в которых ты чувствуешь себя собой.</p></div>
+  <div class="features">
+    <article class="feature"><div class="num">01</div><h3>AI-стилист</h3><p>Загрузи фото вещей и получи идеи сочетаний, подсказки по цветам и персональные рекомендации.</p></article>
+    <article class="feature"><div class="num">02</div><h3>Trend forecast</h3><p>Изучай сезонные палитры, силуэты и материалы. Понимай, как адаптировать тренды под себя.</p></article>
+    <article class="feature"><div class="num">03</div><h3>Мнение экспертов</h3><p>Читайте советы стилистов и дизайнеров, учитесь видеть детали и развивать собственный вкус.</p></article>
+  </div>
+</section>
+<section class="section wardrobe" id="wardrobe">
+  <div class="section-head"><div class="eyebrow">YOUR DIGITAL WARDROBE</div><h2>Начни со своего гардероба</h2><p>Загрузи фотографию вещи или образа — получи демонстрационный разбор.</p></div>
+  <div class="wardrobe-grid">
+    <div>
+      <h2 style="font:36px Georgia;font-weight:400">Твой шкаф —<br>твоя история.</h2>
+      <p style="font-size:13px;line-height:1.8;color:#655d62">Необязательно покупать новое, чтобы выглядеть по-новому. Иногда достаточно увидеть привычные вещи под другим углом.</p>
+      <ul style="font-size:13px;line-height:2;color:#655d62"><li>Идеи новых сочетаний</li><li>Подсказки по цветовой палитре</li><li>Вдохновение для повседневных образов</li></ul>
+    </div>
+    <div>
+      <div class="uploadbox">
+        <div class="upload-icon">＋</div><strong>Добавь фото гардероба</strong>
+        <p>Выбери изображение в формате JPG, PNG или WEBP.<br>Для демо-функции фото обрабатывается только в браузере.</p>
+        <input type="file" id="photo" accept="image/*">
+        <img id="preview" class="preview" alt="Предпросмотр загруженного фото">
+        <button class="primary" id="analyze">ПОЛУЧИТЬ РАЗБОР ↗</button>
+      </div>
+      <div class="analysis" id="result">
+        <h3>Твой style insight</h3>
+        <p id="analysisText">Фото загружено. Ниже — пример того, как может выглядеть персональный разбор TRENDORA AI.</p>
+        <div class="palette"><div class="swatch" style="background:#d8c7b9"></div><div class="swatch" style="background:#85716b"></div><div class="swatch" style="background:#b87983"></div><div class="swatch" style="background:#333038"></div></div>
+        <ul><li>Попробуй сочетать базовые оттенки с одним акцентным цветом.</li><li>Собирай образ из трёх уровней: база, фактура и акцент.</li><li>Перед покупкой новой вещи проверь, сочетается ли она минимум с тремя вещами из твоего гардероба.</li></ul>
+        <small style="color:#9a858b">Демонстрационный анализ: это пока не AI-распознавание содержимого фотографии.</small>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="trends">
+  <div class="section-head"><div class="eyebrow">FASHION FORECAST</div><h2>Палитра вдохновения</h2><p>Пример редакционной подборки цветов для создания образов. Не является подтверждённым прогнозом трендов.</p></div>
+  <div class="trend-grid">
+    <article class="trend"><div class="trend-color" style="background:#b8c9bd"></div><h3>Soft sage</h3><p>Мягкий шалфейный — спокойный цвет для многослойных образов.</p></article>
+    <article class="trend"><div class="trend-color" style="background:#d7b4b8"></div><h3>Dusty rose</h3><p>Пыльная роза — деликатный акцент в романтичной палитре.</p></article>
+    <article class="trend"><div class="trend-color" style="background:#d8c5a5"></div><h3>Warm sand</h3><p>Тёплый песочный — универсальная основа капсульного гардероба.</p></article>
+    <article class="trend"><div class="trend-color" style="background:#777b91"></div><h3>Muted blue</h3><p>Приглушённый синий — прохладный контраст для повседневного стиля.</p></article>
+  </div>
+</section>
+<section class="section experts" id="experts">
+  <div class="section-head"><div class="eyebrow">LEARN FROM THE EXPERTS</div><h2>Взгляд профессионалов</h2><p>Экспертная библиотека — место для знаний, которые помогают формировать собственный стиль.</p></div>
+  <div class="expert-grid">
+    <article class="expert"><div class="avatar">S</div><h3>Сила силуэта</h3><small>УРОК ПО СТИЛЮ</small><p>Смотри не только на размер вещи, но и на пропорции: длина, объём и линия плеч меняют впечатление от всего образа.</p></article>
+    <article class="expert"><div class="avatar">C</div><h3>Цветовой баланс</h3><small>ЦВЕТ И СОЧЕТАНИЯ</small><p>Начни с двух базовых оттенков и добавь один акцент. Так образ будет выглядеть цельно, но не скучно.</p></article>
+    <article class="expert"><div class="avatar">F</div><h3>Умная капсула</h3><small>ГАРДЕРОБ</small><p>Выбирай вещи, которые работают вместе. Хорошая капсула — не количество одежды, а количество сочетаний.</p></article>
+  </div>
+  <p style="font-size:10px;color:#bdaeb4;text-align:center;margin-top:20px">Материалы демонстрационные, не приписываются конкретным дизайнерам. Имена приглашённых экспертов добавляются с их согласия.</p>
+</section>
+<section class="section" id="community">
+  <div class="community">
+    <div><div class="eyebrow">FASHION COMMUNITY</div><h2 style="font:40px Georgia;font-weight:400">Стиль становится интереснее вместе.</h2><p style="font-size:13px;line-height:1.8;color:#655d62">В будущем участники смогут публиковать свои образы, задавать вопросы стилистам, получать обратную связь и открывать новых дизайнеров Казахстана.</p></div>
+    <div class="community-card"><h3>Твой голос — часть моды.</h3><p>Создавай, экспериментируй, делись идеями и вдохновляй других. TRENDORA строит пространство, где у каждого есть право на собственный стиль.</p><button class="primary" onclick="toast('Раздел сообщества пока в разработке. Это демонстрация будущей функции.')">ПРИСОЕДИНИТЬСbutton></div>
+  </div>
+</section>
+<footer class="footer"><div class="logo">TRENDO<span>RA</span></div><div>AI FASHION PLATFORM · ALMATY, KAZAKHSTAN</div><div>© 2026 TRENDORA AI</div></footer>
+<div class="toast" id="toast"></div>
+<script>
+const photo=document.getElementById('photo'),preview=document.getElementById('preview'),result=document.getElementById('result');
+photo.addEventListener('change',()=>{const f=photo.files[0];if(!f)return;if(!f.type.startsWith('image/')){toast('Пожалуйста, выбери изображение.');return;}preview.src=URL.createObjectURL(f);preview.style.display='block';});
+document.getElementById('analyze').addEventListener('click',()=>{if(!photo.files.length){toast('Сначала загрузи фотографию гардероба.');return;}result.style.display='block';result.scrollIntoView({behavior:'smooth',block:'nearest'});});
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',3200);}
+</script>
+</body>
+</html>
